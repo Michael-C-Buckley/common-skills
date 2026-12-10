@@ -1,0 +1,4 @@
+interface:
+  display_name: "Distill Source Material"
+  short_description: "Build faithful source knowledge bases"
+  default_prompt: "Use $distill-source-material to build or update a durable, source-faithful knowledge base from the material I provide at the target root I name."

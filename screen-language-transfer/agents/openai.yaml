@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screen Language Transfer"
+  short_description: "Flag garbled or anomalous transferred text"
+  default_prompt: "Use $screen-language-transfer to screen this item for garbled, nonsensical, or otherwise anomalous language that needs human review."

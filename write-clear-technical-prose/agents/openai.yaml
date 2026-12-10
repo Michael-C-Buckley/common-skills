@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Clear Technical Prose"
+  short_description: "Revise technical prose without changing meaning"
+  default_prompt: "Use $write-clear-technical-prose to revise the technical text I provide for clarity and consistency while preserving meaning and literal content."

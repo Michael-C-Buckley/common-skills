@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manage Research Memory"
+  short_description: "Manage human-reviewed research memory"
+  default_prompt: "Use $manage-research-memory to manage the named research memory, keeping agent-produced work in drafts until a human explicitly approves it."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conduct Research"
+  short_description: "Investigate questions with traceable evidence"
+  default_prompt: "Use $conduct-research to investigate the question I provide, prefer primary evidence, cite material claims, and state unresolved uncertainty."
